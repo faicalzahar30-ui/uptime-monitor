@@ -1,6 +1,6 @@
 #!/bin/bash
 # site to check
-URL="https://reqres.in/api/users/2"
+URL="https://this-site-does-not-exist-12345.com"
 
 # ask the site for its HTTP code (-s silent, -o hide page)
 CODE=$(curl -s -o /dev/null -w "%{http_code}" $URL)
