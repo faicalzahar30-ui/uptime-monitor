@@ -1,0 +1,14 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: '0 8 * * *'    # every day at 08:00 UTC
+  workflow_dispatch:          # + manual Run button in Actions
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: check website
+        run: bash check.sh
